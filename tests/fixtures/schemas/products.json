@@ -1,0 +1,20 @@
+{
+  "schema_name": "Products Records",
+  "attributes": {
+    "product_id": { 
+      "type": "string", 
+      "policy": "inventory_access",
+      "visibility": true 
+    },
+    "name": { 
+      "type": "string", 
+      "policy": "inventory_access",
+      "visibility": true 
+    },
+    "price": { 
+      "type": "float", 
+      "policy": "inventory_access",
+      "visibility": false 
+    }
+  }
+}
